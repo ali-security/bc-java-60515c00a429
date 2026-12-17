@@ -18,6 +18,8 @@ public class AllTests
 
         suite.addTest(BasicTlsTest.suite());
         suite.addTestSuite(DTLSHandshakeLimitTest.class);
+        suite.addTestSuite(TlsProtocolTest.class);
+        suite.addTestSuite(TlsRSAUtilsTest.class);
 
         return suite;
     }
